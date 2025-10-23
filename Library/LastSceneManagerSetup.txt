@@ -1,0 +1,5 @@
+sceneSetups:
+- path: Assets/HiZ_grass_culling-main/HiZ_grass_culling-main/Hi-Z_Demo/Assets/HzbTest.unity
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0

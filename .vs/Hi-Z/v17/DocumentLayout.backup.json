@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UnityProject\\Hi-Z\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A291EB96-F1FC-647F-868A-AAF33CBBC725}|Assembly-CSharp.csproj|d:\\unityproject\\hi-z\\assets\\hiz_grass_culling-main\\hiz_grass_culling-main\\hi-z_demo\\assets\\hzbdepthtexmaker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A291EB96-F1FC-647F-868A-AAF33CBBC725}|Assembly-CSharp.csproj|solutionrelative:assets\\hiz_grass_culling-main\\hiz_grass_culling-main\\hi-z_demo\\assets\\hzbdepthtexmaker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A291EB96-F1FC-647F-868A-AAF33CBBC725}|Assembly-CSharp.csproj|d:\\unityproject\\hi-z\\assets\\hiz_grass_culling-main\\hiz_grass_culling-main\\hi-z_demo\\assets\\hzbinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A291EB96-F1FC-647F-868A-AAF33CBBC725}|Assembly-CSharp.csproj|solutionrelative:assets\\hiz_grass_culling-main\\hiz_grass_culling-main\\hi-z_demo\\assets\\hzbinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A291EB96-F1FC-647F-868A-AAF33CBBC725}|Assembly-CSharp.csproj|D:\\UnityProject\\Hi-Z\\assets\\hiz_grass_culling-main\\hiz_grass_culling-main\\hi-z_demo\\assets\\hzbculling.compute||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A291EB96-F1FC-647F-868A-AAF33CBBC725}|Assembly-CSharp.csproj|solutionrelative:assets\\hiz_grass_culling-main\\hiz_grass_culling-main\\hi-z_demo\\assets\\hzbculling.compute||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HzbInstance.cs",
+              "DocumentMoniker": "D:\\UnityProject\\Hi-Z\\Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbInstance.cs",
+              "RelativeDocumentMoniker": "Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbInstance.cs",
+              "ToolTip": "D:\\UnityProject\\Hi-Z\\Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbInstance.cs",
+              "RelativeToolTip": "Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbInstance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T03:05:45.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HzbCulling.compute",
+              "DocumentMoniker": "D:\\UnityProject\\Hi-Z\\Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbCulling.compute",
+              "RelativeDocumentMoniker": "Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbCulling.compute",
+              "ToolTip": "D:\\UnityProject\\Hi-Z\\Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbCulling.compute",
+              "RelativeToolTip": "Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbCulling.compute",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-09-11T06:10:22.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HzbDepthTexMaker.cs",
+              "DocumentMoniker": "D:\\UnityProject\\Hi-Z\\Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbDepthTexMaker.cs",
+              "RelativeDocumentMoniker": "Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbDepthTexMaker.cs",
+              "ToolTip": "D:\\UnityProject\\Hi-Z\\Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbDepthTexMaker.cs",
+              "RelativeToolTip": "Assets\\HiZ_grass_culling-main\\HiZ_grass_culling-main\\Hi-Z_Demo\\Assets\\HzbDepthTexMaker.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAQwGAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:09:58.367Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
